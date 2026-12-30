@@ -4,26 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holiday packages across India | Anvi Tour &amp; Travel</title>
-<meta name="description" content="North East, Himalaya, Rajasthan, Kerala and Goa holiday packages with hotels, private cab, meals and sightseeing.">
+<meta name="description" content="North East, Himalaya, Rajasthan, Kerala, Goa, Andaman and more: holiday packages with hotels, private cab, meals and sightseeing.">
 <link rel="icon" href="img/mark.svg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Jost:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main id="main">
-<section class="band dark hero"><div><h1>See India through a new window</h1><p>Holiday packages for the North East, the Himalayas and beyond. Hotels, private cab, meals and sightseeing are all arranged before you leave home.</p><div class="acts"><a class="btn hot" href="packages.html">See all packages</a></div></div><div class="arcade" id="arcade"></div></section>
+<section class="band dark hero"><div id="slides" aria-hidden="true"></div><div class="say"><h1>See India through a new window</h1><p>Mountains, beaches, forts and backwaters. Hotels, private cab, meals and sightseeing are all arranged before you leave home.</p><div class="acts"><a class="btn hot" href="packages.html">See all packages</a><a class="btn ghost" id="slide-link" href="packages.html?theme=mountains">Explore mountains</a></div></div><div class="arcade" id="arcade"></div></section>
 <form class="band wine search" id="filters" action="packages.html"><label>Place<select name="place" id="f-place"><option value="">Anywhere</option></select></label>
 <label>Month<select name="month" id="f-month"><option value="">Any month</option></select></label>
 <label>Budget per person<select name="budget" id="f-budget"><option value="">Any budget</option><option value="15000">Up to ₹15,000</option><option value="20000">Up to ₹20,000</option><option value="30000">Up to ₹30,000</option></select></label><button class="btn hot">Find packages</button></form>
-<section class="band"><div class="top"><h2>Start with the North East</h2><a href="packages.html">See all packages</a></div><div class="cards" data-cards="darjeeling-gangtok meghalaya tawang"></div><p class="note" data-note></p></section>
+<section class="band"><div class="top"><h2>What kind of holiday?</h2></div><div class="themes" id="themes"></div></section>
+<section class="band" style="padding-top:0"><div class="top"><h2>Start with the North East</h2><a href="packages.html">See all packages</a></div><div class="cards" data-cards="darjeeling-gangtok meghalaya tawang"></div><p class="note" data-note></p></section>
 <section class="band wine"><div class="top"><h2>Pick a place</h2><a href="destinations.html">See all destinations and when to go</a></div><div class="places" id="places"></div></section>
 <section class="split"><img data-photo="tsomgo" alt=""><div><h2>From first message to first day</h2><ol class="steps"><li><b>Tell us your dates</b>Send the package you like, your travel dates and how many people are coming.</li><li><b>Get your plan and price</b>We check hotels and cabs for those dates and send a day-by-day plan. Ask for changes until it suits you.</li><li><b>Confirm and travel</b>Once you confirm, you get your hotel and driver details before you leave.</li></ol><a class="btn" href="contact.html#enquiry">Ask for a quote</a></div></section>
 <section class="band"><div class="top"><h2>Mountains, forts and backwaters</h2><a href="packages.html">See all packages</a></div><div class="cards" data-cards="kashmir rajasthan kerala"></div><p class="note" data-note></p></section>
 <section class="band orange ask"><div><h2>Tell us where you want to go</h2><p>Share a few details and we will suggest a package that fits your dates and budget.</p></div><form class="enq"></form></section>
 </main>
-<script src="photos.js"></script>
-<script src="data.js"></script>
-<script src="site.js"></script>
+<script src="photos.js?v=2"></script>
+<script src="data.js?v=2"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>
