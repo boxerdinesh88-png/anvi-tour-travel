@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All holiday packages | Anvi Tour &amp; Travel</title>
+<meta name="description" content="Compare holiday packages by place, month and budget. Every package lists its hotels, route and day-by-day plan.">
+<link rel="icon" href="img/mark.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main">
+<section class="band dark title"><h1>Holiday packages</h1><p>Choose a place, a month or a budget to narrow the list.</p></section>
+<form class="band wine filters" id="filters"><label>Place<select name="place" id="f-place"><option value="">Anywhere</option></select></label>
+<label>Month<select name="month" id="f-month"><option value="">Any month</option></select></label>
+<label>Budget per person<select name="budget" id="f-budget"><option value="">Any budget</option><option value="15000">Up to ₹15,000</option><option value="20000">Up to ₹20,000</option><option value="30000">Up to ₹30,000</option></select></label>
+<label>Sort by<select name="sort" id="f-sort"><option value="">Recommended</option><option value="price">Lowest price</option><option value="days">Shortest trip</option></select></label></form>
+<section class="band"><div class="top"><h2 id="count" aria-live="polite"></h2><button class="btn line" id="clear">Clear filters</button></div><div class="cards" id="results"></div>
+<p id="none" hidden>No package matches all of these. Clear a filter, or <a href="contact.html#enquiry">ask us to plan one for you</a>.</p><p class="note" data-note></p></section>
+</main>
+<script src="photos.js"></script>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
